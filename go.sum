@@ -314,3 +314,5 @@ tailscale.com v1.106.1 h1:MEOYydLTNoxRsrI3X7v6fdtFZO+ZZjBkZc23cYPjvhc=
 tailscale.com v1.106.1/go.mod h1:eVHgu17wdbpt5GNukZWlvV1YKlBt3rn0lguCyab6+t8=
 tailscale.com v1.106.2 h1:oFUrDbwB+U+oWuX7j6MvNvG8KW+Q5ZeGBsYtFP8ALPA=
 tailscale.com v1.106.2/go.mod h1:eVHgu17wdbpt5GNukZWlvV1YKlBt3rn0lguCyab6+t8=
+tailscale.com v1.106.3 h1:Ydzx8TPZvA/par1YoVDXDYYvmjb+zHCwDgYcX4Dt0M8=
+tailscale.com v1.106.3/go.mod h1:eVHgu17wdbpt5GNukZWlvV1YKlBt3rn0lguCyab6+t8=
