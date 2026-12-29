@@ -7,7 +7,7 @@
 [![Docker Pulls](https://img.shields.io/docker/pulls/zorak1103/notebook)](https://hub.docker.com/r/zorak1103/notebook)
 [![Go Report Card](https://goreportcard.com/badge/github.com/zorak1103/notebook)](https://goreportcard.com/report/github.com/zorak1103/notebook)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-![Go Version](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
+![Go Version](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
@@ -30,7 +30,7 @@ Meeting and Notes Management Application with Tailscale Integration and optional
 
 ## Tech Stack
 
-- **Backend**: Go 1.26+ with stdlib HTTP routing
+- **Backend**: Go 1.27+ with stdlib HTTP routing
 - **Frontend**: React + Vite + TypeScript
 - **Internationalization**: react-i18next (German, English, French, Spanish)
 - **Database**: SQLite with modernc.org/sqlite (Pure Go, no CGO)
@@ -70,7 +70,7 @@ Windows: download `notebook_Windows_x86_64.zip`.
 
 ### From Source
 
-**Prerequisites**: Go 1.26+, Node.js 20+
+**Prerequisites**: Go 1.27+, Node.js 20+
 
 ```bash
 git clone https://github.com/zorak1103/notebook.git

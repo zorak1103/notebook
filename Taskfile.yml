@@ -57,7 +57,7 @@ tasks:
     desc: Run all Go tests
     deps: [prepare:embed]
     cmds:
-      - go test {{.RACE}} ./cmd/... ./internal/...
+      - go test {{.RACE}} ./cmd/... ./internal/... ./tools/...
 
   test:integration:
     desc: Run integration tests (placeholder)
@@ -72,7 +72,7 @@ tasks:
     desc: Run tests with per-file 80% coverage enforcement
     deps: [prepare:embed]
     cmds:
-      - go test {{.RACE}} -coverprofile=coverage.out -covermode=atomic ./cmd/... ./internal/...
+      - go test {{.RACE}} -coverprofile=coverage.out -covermode=atomic ./cmd/... ./internal/... ./tools/...
       - bash scripts/check-coverage.sh coverage.out 80
 
   test:mutation:
@@ -95,7 +95,13 @@ tasks:
     desc: Run golangci-lint for Go
     deps: [prepare:embed]
     cmds:
-      - golangci-lint run --timeout=5m ./cmd/... ./internal/...
+      - golangci-lint run --timeout=5m ./cmd/... ./internal/... ./tools/...
+
+  vulncheck:
+    desc: Fail on called vulnerabilities not listed in .govulncheck-ignore (requires govulncheck; same gate as CI)
+    deps: [prepare:embed]
+    cmds:
+      - go run ./tools/vulngate
 
   # ============================================================================
   # VERIFY
