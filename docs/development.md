@@ -78,7 +78,7 @@ Frontend proxies API requests to backend (configured in `vite.config.ts`).
 
 ## Prerequisites
 
-- Go 1.26+
+- Go 1.27+
 - Node.js 20+
 - Task: `go install github.com/go-task/task/v3/cmd/task@latest` (or via Scoop/Homebrew/apt)
 - golangci-lint v2
